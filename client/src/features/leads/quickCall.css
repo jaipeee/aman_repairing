@@ -1,0 +1,14 @@
+.qc-tab{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:80;background:var(--red);color:#fff;border:0;border-radius:14px 0 0 14px;padding:20px 13px;writing-mode:vertical-rl;font:700 13px/1 'Poppins',sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer;display:flex;align-items:center;gap:10px;box-shadow:-6px 8px 24px rgba(240,18,79,.38);transition:transform .35s cubic-bezier(.2,.8,.2,1),background .2s}
+.qc-tab i{writing-mode:horizontal-tb;font-size:14px}
+.qc-tab:hover{background:var(--red2);transform:translate(-4px,-50%)}
+.qc-overlay{position:fixed;inset:0;background:rgba(11,27,58,.5);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s;z-index:85}
+.qc.open .qc-overlay{opacity:1;visibility:visible;transition-delay:0s}
+.qc-panel{position:fixed;right:0;top:50%;width:min(380px,92vw);max-height:92vh;overflow:auto;background:#fff;border-radius:22px 0 0 22px;padding:30px 26px 26px;box-shadow:-18px 0 50px rgba(11,27,58,.28);transform:translate(105%,-50%);visibility:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),visibility 0s .4s;z-index:90}
+.qc.open .qc-panel{transform:translate(0,-50%);visibility:visible;transition-delay:0s}
+.qc.open .qc-tab{transform:translate(110%,-50%)}
+.qc-x{position:absolute;right:16px;top:14px;border:0;background:#fff0f4;color:var(--red);width:34px;height:34px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer}
+.qc-panel h3{font-size:22px;font-weight:800;color:var(--navy);margin:2px 0 6px}
+.qc-panel>p{font-size:13.5px;color:var(--mute);margin-bottom:18px}
+@media(max-width:560px){
+  .qc-tab{padding:14px 10px;font-size:12px}
+}

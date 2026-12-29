@@ -1,0 +1,37 @@
+{
+  "name": "aman-repairing",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "nodemon --watch server --watch server.js server.js",
+    "build": "next build client",
+    "start": "cross-env NODE_ENV=production node server.js",
+    "lint": "eslint .",
+    "admin:create": "node server/src/scripts/create-admin.js",
+    "db:setup": "node server/src/scripts/setup-db.js"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "6.0.0",
+    "@fortawesome/fontawesome-free": "6.5.1",
+    "bcryptjs": "3.0.3",
+    "cross-env": "10.1.0",
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.5",
+    "helmet": "9.0.0",
+    "mysql2": "3.26.4",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanitize-html": "2.19.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.1",
+    "nodemon": "3.1.14"
+  }
+}

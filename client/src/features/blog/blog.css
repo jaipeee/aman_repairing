@@ -1,0 +1,43 @@
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.post{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 22px rgba(11,27,58,.08)}
+.post .im{position:relative;aspect-ratio:16/9;background:#e8eefb;overflow:hidden}
+.post .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.date{position:absolute;left:10px;bottom:10px;background:var(--red);color:#fff;font-size:11px;font-weight:600;padding:3px 10px;border-radius:5px}
+.post div.t{padding:18px 20px 20px}
+.post h3{font-size:16px;line-height:1.35;color:var(--navy);font-weight:700}
+.post a.more{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:var(--red)}
+@media(max-width:900px){
+  .blog-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .blog-grid{grid-template-columns:1fr}
+}
+@media(max-width:900px){
+  .blog-grid{grid-template-columns:1fr;gap:16px}
+  .post{display:grid;grid-template-columns:42% 1fr}
+  .post .im{aspect-ratio:auto;min-height:160px}
+  .post div.t{display:flex;flex-direction:column;justify-content:center}
+}
+@media(max-width:560px){
+  .post{display:block}
+  .post .im{aspect-ratio:16/9;min-height:0}
+}
+.bfeat .im{position:relative;min-height:340px;background:#e8eefb}
+.bfeat .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bcard .im{position:relative;aspect-ratio:16/10;background:#e8eefb;overflow:hidden}
+.bcard .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.bcard:hover .im img{transform:scale(1.06)}
+.bcard .im .bcat{position:absolute;left:14px;top:14px;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+@media(max-width:900px){
+  .bfeat .im{min-height:240px}
+}
+.pbanner.post h1{max-width:900px}
+.pbanner.post h1{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.prose{max-width:820px}
+.prose h2{margin:24px 0 10px}
+.prose ul,.prose ol{list-style:revert;padding-left:22px}
+.prose p{margin-bottom:12px}
+.prose img{border-radius:var(--r);margin-bottom:20px}
+.prose a:not(.btn){color:var(--red)}
+.filters{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:0 0 20px}
+.filters input{max-width:320px}
